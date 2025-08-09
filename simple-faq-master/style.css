@@ -1,0 +1,130 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    line-height: 1.5;
+    font-family: "Inter", sans-serif;
+    }
+
+
+
+section {
+  max-width: 400px;
+  background-color: rgba(210, 213, 218, 0.2);
+  height: 100vh;
+  margin: 0 auto;
+}
+
+ .author-info {
+        font-size: 14px;
+        text-align: center;
+        margin-top: 16px;
+        color: rgb(55, 65, 81);
+      }
+
+      .author-info a {
+        text-decoration: none;
+      }
+
+/* HEADING */
+
+header {
+  margin-top: 2.5rem;
+  text-align: center;
+  padding: 0 2rem;
+}
+
+.heading {
+  font-size: 2.2rem;
+  font-weight: bold;
+  line-height: 1.1;
+}
+
+.heading-paragraph {
+  margin-top: 1rem;
+}
+
+/* SECTION TRACKING-CONTAINER */
+
+.help-center {
+  font-size: 1rem;
+  font-weight: 400;
+}
+
+a {
+  text-decoration: none;
+}
+
+
+.container {
+  padding: 2rem  2rem;
+  margin: 0 auto;
+}
+
+.tracking {
+   margin-top: 4rem;
+}
+
+.tracking ol, ul {
+  margin-top: 0.5rem;
+  padding: 0 2rem;
+}
+
+.tracking li {
+  font-size: 0.9rem;
+  padding: 0.5rem;
+  line-height: 2;
+  font-weight: 400;
+}
+
+.tracking-p {
+  margin-top: 0.8rem;
+}
+
+.line {
+  width: 80%;
+  height: 0.1vh;
+  background-color: black;
+  margin: 0 auto;
+}
+/* SECTION TRACKING-CONTAINER */
+
+ul li {
+  line-height: 2;
+}
+
+.return {
+  margin-bottom: 1rem;
+}
+
+.policy {
+  margin-top: 1rem;
+}
+
+@media (min-width: 600px) {
+  section {
+    min-width: 100%;
+    height: 80vh;
+  }
+
+  .container {
+    max-width: 800px;
+  }
+
+  .line {
+  width: 45%;
+  
+}
+}
+
+
+@media (min-width: 1854px) {
+  .line {
+    width: 35%;
+  }
+}
